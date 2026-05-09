@@ -40,6 +40,7 @@ class BaseCtl(ABC):
         if "GET" == request.method:
             return self.display(request, params)
         elif "POST" == request.method:
+            print('pppppppppppppppppppppppppppppppppppppppppppp')
             self.request_to_form(request.POST)
             if self.input_validation():
                 logger.warning("%s.input_validation() failed form=%s", self.__class__.__name__, self.form)
